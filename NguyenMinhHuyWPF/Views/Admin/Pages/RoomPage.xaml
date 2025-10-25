@@ -1,0 +1,49 @@
+﻿<Page x:Class="NguyenMinhHuyWPF.Views.Admin.Pages.RoomPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:vm="clr-namespace:NguyenMinhHuyWPF.ViewModels.Admin"
+      Title="Room Management"
+      Background="{StaticResource AppBackgroundBrush}">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Room Management"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   Foreground="{StaticResource PrimaryBrush}"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,10"/>
+
+        <DataGrid Grid.Row="1"
+                  ItemsSource="{Binding Rooms}"
+                  SelectedItem="{Binding SelectedRoom, Mode=TwoWay}"
+                  AutoGenerateColumns="False"
+                  Margin="0,10,0,10"
+                  CanUserAddRows="False"
+                  IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding RoomId}" Width="50"/>
+                <DataGridTextColumn Header="Number" Binding="{Binding RoomNumber}" Width="100"/>
+                <DataGridTextColumn Header="Description" Binding="{Binding RoomDetailDescription}" Width="200"/>
+                <DataGridTextColumn Header="Capacity" Binding="{Binding RoomMaxCapacity}" Width="80"/>
+                <DataGridTextColumn Header="Price/Day" Width="100">
+                    <DataGridTextColumn.Binding>
+                        <Binding Path="RoomPricePerDay" StringFormat="{}{0:C}" />
+                    </DataGridTextColumn.Binding>
+                </DataGridTextColumn>
+                <DataGridTextColumn Header="Status" Binding="{Binding RoomStatus}" Width="80"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Add" Command="{Binding AddCommand}" Style="{StaticResource SuccessButton}" Width="100" Margin="10,0"/>
+            <Button Content="Edit" Command="{Binding EditCommand}" Style="{StaticResource WarningButton}" Width="100" Margin="10,0"/>
+            <Button Content="Delete" Command="{Binding DeleteCommand}" Style="{StaticResource DangerButton}" Width="100" Margin="10,0"/>
+        </StackPanel>
+    </Grid>
+</Page>

@@ -1,0 +1,73 @@
+﻿<Window x:Class="NguyenMinhHuyWPF.Views.Admin.Dialogs.BookingDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Booking Information"
+        Width="480"
+        MinHeight="460"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="{StaticResource AppBackgroundBrush}">
+
+    <Border CornerRadius="12"
+            Padding="24"
+            Margin="16"
+            Background="White"
+            BorderBrush="#DDD"
+            BorderThickness="1"
+            SnapsToDevicePixels="True">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="8" ShadowDepth="2" Color="#444"/>
+        </Border.Effect>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Header -->
+            <TextBlock Text="{Binding DialogTitle, FallbackValue=Booking Details}"
+                       FontSize="22"
+                       FontWeight="Bold"
+                       Foreground="{StaticResource PrimaryBrush}"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,20"/>
+
+            <StackPanel Grid.Row="1">
+                <TextBlock Text="Customer:" Margin="0,0,0,5"/>
+                <ComboBox ItemsSource="{Binding Customers}"
+                          SelectedValue="{Binding Model.CustomerID}"
+                          DisplayMemberPath="CustomerFullName"
+                          SelectedValuePath="CustomerID"
+                          Height="30"/>
+
+                <TextBlock Text="Room:" Margin="0,10,0,5"/>
+                <ComboBox ItemsSource="{Binding Rooms}"
+                          SelectedValue="{Binding SelectedRoomID}"
+                          DisplayMemberPath="RoomNumber"
+                          SelectedValuePath="RoomID"
+                          Height="30"/>
+
+                <TextBlock Text="Start Date:" Margin="0,10,0,5"/>
+                <DatePicker SelectedDate="{Binding Model.StartDate}" Height="30"/>
+
+                <TextBlock Text="End Date:" Margin="0,10,0,5"/>
+                <DatePicker SelectedDate="{Binding Model.EndDate}" Height="30"/>
+
+                <TextBlock Text="Status:" Margin="0,10,0,5"/>
+                <ComboBox SelectedValue="{Binding Model.BookingStatus}" Height="30">
+                    <ComboBoxItem Content="Pending" Tag="0"/>
+                    <ComboBoxItem Content="Active" Tag="1"/>
+                    <ComboBoxItem Content="Canceled" Tag="2"/>
+                </ComboBox>
+            </StackPanel>
+
+            <!-- Buttons -->
+            <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+                <Button Content="Save" Width="120" Height="35" Style="{StaticResource PrimaryButton}" Command="{Binding SaveCommand}" Margin="8,0"/>
+                <Button Content="Cancel" Width="120" Height="35" Style="{StaticResource WarningButton}" Command="{Binding CancelCommand}" Margin="8,0"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>

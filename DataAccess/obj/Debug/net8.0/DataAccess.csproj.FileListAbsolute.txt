@@ -1,0 +1,15 @@
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\bin\Debug\net8.0\DataAccess.deps.json
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\bin\Debug\net8.0\DataAccess.dll
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\bin\Debug\net8.0\DataAccess.pdb
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\bin\Debug\net8.0\BusinessObjects.dll
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\bin\Debug\net8.0\BusinessObjects.pdb
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\DataAccess.csproj.AssemblyReference.cache
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\DataAccess.AssemblyInfoInputs.cache
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\DataAccess.AssemblyInfo.cs
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\DataAccess.csproj.CoreCompileInputs.cache
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\DataAccess.csproj.Up2Date
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\DataAccess.dll
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\refint\DataAccess.dll
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\DataAccess.pdb
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\DataAccess\obj\Debug\net8.0\ref\DataAccess.dll

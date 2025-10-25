@@ -1,0 +1,36 @@
+﻿<Page x:Class="NguyenMinhHuyWPF.Views.Customer.Pages.HistoryPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:vm="clr-namespace:NguyenMinhHuyWPF.ViewModels.CustomerRole"
+      Title="Booking History">
+
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Booking History"
+                   FontSize="24"
+                   FontWeight="Bold"
+                   Foreground="{StaticResource PrimaryBrush}"
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,10"/>
+
+        <DataGrid Grid.Row="1"
+                  ItemsSource="{Binding BookingHistory}"
+                  AutoGenerateColumns="False"
+                  CanUserAddRows="False"
+                  AlternatingRowBackground="#f6f8fb"
+                  RowBackground="White">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Booking ID" Binding="{Binding BookingID}" Width="100"/>
+                <DataGridTextColumn Header="Room" Binding="{Binding RoomNumber}" Width="100"/>
+                <DataGridTextColumn Header="Start" Binding="{Binding StartDate, StringFormat={}{0:dd/MM/yyyy}}" Width="150"/>
+                <DataGridTextColumn Header="End" Binding="{Binding EndDate, StringFormat={}{0:dd/MM/yyyy}}" Width="150"/>
+                <DataGridTextColumn Header="Total" Binding="{Binding Total, StringFormat={}{0:C}}" Width="150"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Page>

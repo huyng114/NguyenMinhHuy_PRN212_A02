@@ -1,0 +1,14 @@
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+D:\C-Sharp\NguyenMinhHuy_PRN212_A02\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll
